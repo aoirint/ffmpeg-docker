@@ -17,14 +17,19 @@ GHCR の `ghcr.io/aoirint/ffmpeg` でも同じタグを使えます。
 `latest`、`v<version>`、`edge` はそれぞれ通常版の対応するタグと同じイメージを指します。
 イメージをあらかじめ取得するには、例えば `docker pull aoirint/ffmpeg:ubuntu` を実行します。
 
-## 入出力ファイルを指定する
+## CPU を使う
 
 作業ディレクトリをコンテナにマウントし、そこにある `input.mp4` から音声を取り出す例です。
-Bash などの POSIX 互換シェルで実行します。
 
-```shell
-docker run --rm --mount "type=bind,source=${PWD},target=/work" -w /work \
-  aoirint/ffmpeg:ubuntu -i input.mp4 -vn output.mp3
+```sh
+docker run \
+  --rm \
+  --volume ./:/work \
+  --workdir /work \
+  aoirint/ffmpeg:ubuntu \
+  -i input.mp4 \
+  -vn \
+  output.mp3
 ```
 
 ## NVIDIA GPU を使う
@@ -36,10 +41,18 @@ NVENC を使う前に、[README のドライバー要件](../README.md#docker-�
 CUDA でデコードし、NVENC で H.264 にエンコードする例です。
 上と同じディレクトリで実行します。
 
-```shell
-docker run --rm --gpus 'all,"capabilities=compute,video"' \
-  --mount "type=bind,source=${PWD},target=/work" -w /work aoirint/ffmpeg:nvidia \
-  -hwaccel cuda -hwaccel_output_format cuda -i input.mp4 -c:v h264_nvenc output-nvenc.mp4
+```sh
+docker run \
+  --rm \
+  --gpus 'all,"capabilities=compute,video"' \
+  --volume ./:/work \
+  --workdir /work \
+  aoirint/ffmpeg:nvidia \
+  -hwaccel cuda \
+  -hwaccel_output_format cuda \
+  -i input.mp4 \
+  -c:v h264_nvenc \
+  output-nvenc.mp4
 ```
 
 旧 Mesa VDPAU バックエンドは Ubuntu 26.04 ベースのイメージには含まれません。

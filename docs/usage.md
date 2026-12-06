@@ -24,10 +24,10 @@ GHCR の `ghcr.io/aoirint/ffmpeg` でも同じタグを使えます。
 ```sh
 docker run \
   --rm \
-  --volume ./:/work \
-  --workdir /work \
+  --volume './:/work' \
+  --workdir '/work' \
   aoirint/ffmpeg:ubuntu \
-  -i input.mp4 \
+  -i 'input.mp4' \
   -vn \
   output.mp3
 ```
@@ -45,13 +45,13 @@ CUDA でデコードし、NVENC で H.264 にエンコードする例です。
 docker run \
   --rm \
   --gpus 'all,"capabilities=compute,video"' \
-  --volume ./:/work \
-  --workdir /work \
+  --volume './:/work' \
+  --workdir '/work' \
   aoirint/ffmpeg:nvidia \
-  -hwaccel cuda \
-  -hwaccel_output_format cuda \
-  -i input.mp4 \
-  -c:v h264_nvenc \
+  -hwaccel 'cuda' \
+  -hwaccel_output_format 'cuda' \
+  -i 'input.mp4' \
+  -c:v 'h264_nvenc' \
   output-nvenc.mp4
 ```
 

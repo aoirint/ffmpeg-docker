@@ -30,17 +30,19 @@ NVIDIA 版で GPU を使うには、ホストで Docker コンテナから GPU �
 NVENC を使う場合は、Linux・Windows ともに NVIDIA ドライバー 610.0 以降が必要です。
 
 ```shell
-docker run --rm --gpus all,capabilities=video aoirint/ffmpeg:nvidia -version
+docker run --rm --gpus 'all,capabilities=video' aoirint/ffmpeg:nvidia -version
 ```
 
 GPU を使った変換、指定バージョンや edge のタグは [使い方](docs/usage.md) を参照してください。
+
+## ライセンス
+
+この構成の FFmpeg は GNU General Public License version 3 or later で提供されます。
+詳細は [第三者ソフトウェアの通知](THIRD_PARTY_NOTICES.md) と
+[FFmpeg のライセンス情報](https://ffmpeg.org/legal.html)を参照してください。
 
 ## 関連文書
 
 - [Docker Hub](https://hub.docker.com/r/aoirint/ffmpeg)
 - [変更履歴](CHANGELOG.md)
 - [開発者向け文書](docs/README.md)
-
-この構成の FFmpeg は GNU General Public License version 3 or later で提供されます。
-詳細は [第三者ソフトウェアの通知](THIRD_PARTY_NOTICES.md) と
-[FFmpeg のライセンス情報](https://ffmpeg.org/legal.html)を参照してください。

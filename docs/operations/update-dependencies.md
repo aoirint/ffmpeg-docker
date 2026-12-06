@@ -33,14 +33,16 @@ Docker daemon と Bash、GNU timeout、tar が必要です。Docker Desktop で�
 ```shell
 # FORK_COMMIT にレビュー対象の完全 commit SHA を設定してから実行します。
 : "${FORK_COMMIT:?Set the reviewed fork commit SHA}"
-docker buildx build --check .
+docker buildx build --check '.'
 # 通常版は make build、NVIDIA 版は make build-nvidia でもビルドできます。
-docker build -t ffmpeg:review \
-  --build-arg FFMPEG_REPOSITORY_URL=https://github.com/aoirint/FFmpeg.git \
-  --build-arg "FFMPEG_VERSION=${FORK_COMMIT}" .
-scripts/test-runtime.sh ffmpeg:review
-scripts/test-rtmp-strict-paths.sh ffmpeg:review
-scripts/test-codecs-and-tls.sh ffmpeg:review
+docker build \
+  --tag 'ffmpeg:review' \
+  --build-arg 'FFMPEG_REPOSITORY_URL=https://github.com/aoirint/FFmpeg.git' \
+  --build-arg "FFMPEG_VERSION=${FORK_COMMIT}" \
+  '.'
+scripts/test-runtime.sh 'ffmpeg:review'
+scripts/test-rtmp-strict-paths.sh 'ffmpeg:review'
+scripts/test-codecs-and-tls.sh 'ffmpeg:review'
 ```
 
 RTMP test は internal network と一時 volume を作成します。app / stream 拒否、空の stream file、
@@ -49,13 +51,23 @@ CRLF、UID/GID 1000:1000 と mode 600、secret 非露出、tee / fifo の 2 出�
 異常終了で残った場合も、実行時の固有名を確認し、そのリソースだけを削除してください。
 
 通常版も build し、全3バリアントで `scripts/test-runtime.sh IMAGE` と codec / TLS test を実行します。
-NVIDIA 版は `make build-nvidia` 後、対応 GPU 上で `scripts/test-nvidia.sh ffmpeg:nvidia` を実行します。
+NVIDIA 版は `make build-nvidia` 後、対応 GPU 上で `scripts/test-nvidia.sh 'ffmpeg:nvidia'` を実行します。
 H.264 / HEVC / AV1 の NVENC encode、CUDA decode、CUVID decode を、非 root・read-only rootfs で検証します。
 driver と NVIDIA Container Toolkit が必要です。公開済み digest の検証も同じ script で行います。
 runtime test は FFmpeg と付属 CLI の共有ライブラリ解決、開発ツールの除外、同梱通知、GPLv3+ 表示を確認します。
 
-ライブラリ単体の開発用ビルドには `docker build --target vpx .` のようにステージを指定します。
-全ライブラリを利用する場合は `--target ffmpeg-build` を使います。
+ライブラリ単体の開発用ビルドには、対象ステージを指定します。次は libvpx の例です。
+
+```shell
+docker build --target 'vpx' '.'
+```
+
+全ライブラリを利用する場合は `ffmpeg-build` ステージを指定します。
+
+```shell
+docker build --target 'ffmpeg-build' '.'
+```
+
 `BASE_IMAGE` と `RUNTIME_IMAGE` は Ubuntu 26.04 の ABI と architecture を揃えて更新してください。
 APT スナップショットを更新するときは、署名付きインデックスで初回 HTTPS 取得用の
 CA パッケージの SHA-256 も確認します。キャッシュなしで初回の APT 取得を確認します。

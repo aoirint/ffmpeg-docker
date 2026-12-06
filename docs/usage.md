@@ -1,6 +1,6 @@
 # Docker イメージの使い方
 
-初めて使う場合は、[README の実行例](../README.md#docker-で実行する)から始めてください。
+基本的な実行例は [README](../README.md#docker-で実行する) にあります。
 
 ## タグ
 

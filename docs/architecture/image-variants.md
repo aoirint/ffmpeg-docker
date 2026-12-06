@@ -1,7 +1,7 @@
 # イメージバリアントと公開モデル
 
-この設計は [FFmpeg ソースと RTMP 派生機能](../domain/ffmpeg-sources.md) を
-前提とします。
+upstream FFmpeg と aoirint/FFmpeg の関係や派生パッチの仕様は
+[FFmpeg ソースと RTMP 派生機能](../domain/ffmpeg-sources.md) にまとめています。
 
 ## ビルド境界
 

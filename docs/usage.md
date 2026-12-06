@@ -21,7 +21,7 @@ GHCR の `ghcr.io/aoirint/ffmpeg` でも同じタグを使えます。
 
 作業ディレクトリをコンテナにマウントし、そこにある `input.mp4` から音声を取り出す例です。
 
-```sh
+```shell
 docker run \
   --rm \
   --volume './:/work' \
@@ -41,7 +41,7 @@ NVENC を使う前に、[README のドライバー要件](../README.md#docker-�
 CUDA でデコードし、NVENC で H.264 にエンコードする例です。
 上と同じディレクトリで実行します。
 
-```sh
+```shell
 docker run \
   --rm \
   --gpus 'all,"capabilities=compute,video"' \
@@ -63,7 +63,7 @@ VA-API や CUDA/CUVID への移行は
 
 ### ヘルプを表示する
 
-```sh
+```shell
 docker run \
   --rm \
   'aoirint/ffmpeg:ubuntu' \
@@ -72,7 +72,7 @@ docker run \
 
 ### 対応形式を一覧表示する
 
-```sh
+```shell
 docker run \
   --rm \
   'aoirint/ffmpeg:ubuntu' \
@@ -81,7 +81,7 @@ docker run \
 
 ### エンコーダーを一覧表示する
 
-```sh
+```shell
 docker run \
   --rm \
   'aoirint/ffmpeg:ubuntu' \
@@ -90,7 +90,7 @@ docker run \
 
 ### デコーダーを一覧表示する
 
-```sh
+```shell
 docker run \
   --rm \
   'aoirint/ffmpeg:ubuntu' \

@@ -30,7 +30,7 @@
 Docker daemon と Bash、GNU timeout、tar が必要です。Docker Desktop でも使用できます。
 外部サービス、実際の credential、本番 listener は使いません。
 
-```sh
+```shell
 # FORK_COMMIT にレビュー対象の完全 commit SHA を設定してから実行します。
 : "${FORK_COMMIT:?Set the reviewed fork commit SHA}"
 docker buildx build --check '.'
@@ -58,13 +58,13 @@ runtime test は FFmpeg と付属 CLI の共有ライブラリ解決、開発ツ
 
 ライブラリ単体の開発用ビルドには、対象ステージを指定します。次は libvpx の例です。
 
-```sh
+```shell
 docker build --target 'vpx' '.'
 ```
 
 全ライブラリを利用する場合は `ffmpeg-build` ステージを指定します。
 
-```sh
+```shell
 docker build --target 'ffmpeg-build' '.'
 ```
 

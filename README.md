@@ -17,20 +17,20 @@ FFmpeg を Docker で実行するためのイメージです。FFmpeg、ffprobe�
 通常版で FFmpeg のバージョンを表示します。
 
 ```shell
-docker run --rm aoirint/ffmpeg:ubuntu -version
+docker run --rm 'aoirint/ffmpeg:ubuntu' -version
 ```
 
 aoirint/FFmpeg 版も同じように起動できます。
 
 ```shell
-docker run --rm aoirint/ffmpeg:ubuntu-aoirint -version
+docker run --rm 'aoirint/ffmpeg:ubuntu-aoirint' -version
 ```
 
 NVIDIA 版で GPU を使うには、ホストで Docker コンテナから GPU を利用できる構成が必要です。
 NVENC を使う場合は、Linux・Windows ともに NVIDIA ドライバー 610.0 以降が必要です。
 
 ```shell
-docker run --rm --gpus 'all,capabilities=video' aoirint/ffmpeg:nvidia -version
+docker run --rm --gpus 'all,capabilities=video' 'aoirint/ffmpeg:nvidia' -version
 ```
 
 GPU を使った変換、指定バージョンや edge のタグは [使い方](docs/usage.md) を参照してください。

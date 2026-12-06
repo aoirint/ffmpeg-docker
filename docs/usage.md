@@ -26,10 +26,10 @@ docker run \
   --rm \
   --volume './:/work' \
   --workdir '/work' \
-  aoirint/ffmpeg:ubuntu \
+  'aoirint/ffmpeg:ubuntu' \
   -i 'input.mp4' \
   -vn \
-  output.mp3
+  'output.mp3'
 ```
 
 ## NVIDIA GPU を使う
@@ -47,12 +47,12 @@ docker run \
   --gpus 'all,"capabilities=compute,video"' \
   --volume './:/work' \
   --workdir '/work' \
-  aoirint/ffmpeg:nvidia \
+  'aoirint/ffmpeg:nvidia' \
   -hwaccel 'cuda' \
   -hwaccel_output_format 'cuda' \
   -i 'input.mp4' \
   -c:v 'h264_nvenc' \
-  output-nvenc.mp4
+  'output-nvenc.mp4'
 ```
 
 旧 Mesa VDPAU バックエンドは Ubuntu 26.04 ベースのイメージには含まれません。
@@ -66,7 +66,7 @@ VA-API や CUDA/CUVID への移行は
 ```sh
 docker run \
   --rm \
-  aoirint/ffmpeg:ubuntu \
+  'aoirint/ffmpeg:ubuntu' \
   -help
 ```
 
@@ -75,7 +75,7 @@ docker run \
 ```sh
 docker run \
   --rm \
-  aoirint/ffmpeg:ubuntu \
+  'aoirint/ffmpeg:ubuntu' \
   -formats
 ```
 
@@ -84,7 +84,7 @@ docker run \
 ```sh
 docker run \
   --rm \
-  aoirint/ffmpeg:ubuntu \
+  'aoirint/ffmpeg:ubuntu' \
   -encoders
 ```
 
@@ -93,6 +93,6 @@ docker run \
 ```sh
 docker run \
   --rm \
-  aoirint/ffmpeg:ubuntu \
+  'aoirint/ffmpeg:ubuntu' \
   -decoders
 ```

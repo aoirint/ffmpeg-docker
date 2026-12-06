@@ -59,11 +59,40 @@ docker run \
 VA-API や CUDA/CUVID への移行は
 [ハードウェアデコードの範囲](architecture/image-variants.md#ハードウェア-decode-の範囲)を参照してください。
 
-## FFmpeg の機能を調べる
+## ヘルプ・対応形式・コーデックを確認する
 
-`-help`、`-formats`、`-encoders`、`-decoders` で、
-選んだイメージのヘルプや対応形式・コーデックを確認できます。
+### ヘルプを表示する
 
-```shell
-docker run --rm aoirint/ffmpeg:ubuntu -encoders
+```sh
+docker run \
+  --rm \
+  aoirint/ffmpeg:ubuntu \
+  -help
+```
+
+### 対応形式を一覧表示する
+
+```sh
+docker run \
+  --rm \
+  aoirint/ffmpeg:ubuntu \
+  -formats
+```
+
+### エンコーダーを一覧表示する
+
+```sh
+docker run \
+  --rm \
+  aoirint/ffmpeg:ubuntu \
+  -encoders
+```
+
+### デコーダーを一覧表示する
+
+```sh
+docker run \
+  --rm \
+  aoirint/ffmpeg:ubuntu \
+  -decoders
 ```

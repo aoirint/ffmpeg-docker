@@ -37,7 +37,7 @@ GPU を使った変換、指定バージョンや edge のタグは [使い方](
 
 ## ライセンス
 
-この構成の FFmpeg は GNU General Public License version 3 or later で提供されます。
+本リポジトリの構成における FFmpeg は GNU General Public License version 3 or later で提供されます。
 詳細は [第三者ソフトウェアの通知](THIRD_PARTY_NOTICES.md) と
 [FFmpeg のライセンス情報](https://ffmpeg.org/legal.html)を参照してください。
 

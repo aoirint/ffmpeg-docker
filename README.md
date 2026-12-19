@@ -33,7 +33,7 @@ NVENC を使う場合は、Linux・Windows ともに NVIDIA ドライバー 610.
 docker run --rm --gpus 'all,capabilities=video' 'aoirint/ffmpeg:nvidia' -version
 ```
 
-GPU を使った変換、指定バージョンや edge のタグは [使い方](docs/usage.md) を参照してください。
+GPU を使った変換、指定バージョンや edge のタグは [使い方](docs/user/usage.md) を参照してください。
 
 ## ライセンス
 

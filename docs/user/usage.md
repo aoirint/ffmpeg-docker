@@ -1,6 +1,6 @@
 # Docker イメージの使い方
 
-基本的な実行例は [README](../README.md#docker-で実行する) にあります。
+基本的な実行例は [README](../../README.md#docker-で実行する) にあります。
 
 ## タグ
 
@@ -36,7 +36,7 @@ docker run \
 
 Linux ホストでは NVIDIA Container Toolkit を設定します。
 Windows では、[Docker Desktop の WSL 2 バックエンドで GPU を使う手順](https://docs.docker.com/desktop/features/gpu/)を参照してください。
-NVENC を使う前に、[README のドライバー要件](../README.md#docker-で実行する)を確認してください。
+NVENC を使う前に、[README のドライバー要件](../../README.md#docker-で実行する)を確認してください。
 
 CUDA でデコードし、NVENC で H.264 にエンコードする例です。
 上と同じディレクトリで実行します。
@@ -57,7 +57,7 @@ docker run \
 
 旧 Mesa VDPAU バックエンドは Ubuntu 26.04 ベースのイメージには含まれません。
 VA-API や CUDA/CUVID への移行は
-[ハードウェアデコードの範囲](architecture/image-variants.md#ハードウェア-decode-の範囲)を参照してください。
+[ハードウェアデコードの範囲](../architecture/image-variants.md#ハードウェア-decode-の範囲)を参照してください。
 
 ## ヘルプ・対応形式・コーデックを確認する
 

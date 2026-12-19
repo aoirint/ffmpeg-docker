@@ -26,7 +26,7 @@ FFmpeg の Docker イメージを保守するリポジトリです。
 - 依存関係やビルドの変更: [ローカル検証](docs/operations/update-dependencies.md#ローカル検証)。
   変更に応じて検証を実行し、省略した検証と理由は PR に記載します。
 - 公開・リリース: [Docker イメージの公開](docs/operations/publish-images.md)
-- README・利用文書に載せる実行例: [Docker コマンド例の書き方](docs/README.md#docker-コマンド例の書き方)
+- README・利用文書に載せる実行例: [Docker コマンド例の書き方](docs/operations/write-docker-examples.md)
 
 ## Agent Skills
 

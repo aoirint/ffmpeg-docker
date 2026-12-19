@@ -112,10 +112,10 @@ Ubuntu runtime packages, including x265, retain their package copyright files un
 - Virtual paths: `apm-workflow`, `changelog-workflow`, `code-quality-check`,
   `commit-message-quality-check`, `docker-quality-check`,
   `git-worktree-workflow`, `github-actions-quality-check`, `github-workflow`,
-  `prose-quality-check`, `security-check`, and
-  `domain-architecture-docs-workflow`
-- Commit: `d7e4e238f6aa4f80b1be13194a0e291bc18aef0f`
-- License: MIT, <https://github.com/aoirint/skills/blob/d7e4e238f6aa4f80b1be13194a0e291bc18aef0f/LICENSE>
+  `prose-quality-check`, `security-check`, `domain-architecture-docs-workflow`,
+  and `runbook-workflow`
+- Commit: `743957fe693da6cba6f96f5c018c03bd0f046a41`
+- License: MIT, <https://github.com/aoirint/skills/blob/743957fe693da6cba6f96f5c018c03bd0f046a41/LICENSE>
 - Copyright: Copyright (c) 2026 aoirint
 
 The full license text is available at the linked canonical source. This notice

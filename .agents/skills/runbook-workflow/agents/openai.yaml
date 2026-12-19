@@ -1,0 +1,6 @@
+interface:
+  display_name: "Runbook Workflow"
+  short_description: "Write and review command-based runbooks."
+  default_prompt: >-
+    Use $runbook-workflow to turn these steps into a runbook with prerequisites
+    and copyable commands in execution order.

@@ -6,14 +6,22 @@ aoirint/FFmpeg の `master` を upstream `master` へfast-forwardします。
 ffmpeg-docker のイメージは安定版タグを使用するため、この操作では
 Docker workflowの参照versionを変更しません。
 
+## 前提
+
+- Git
+- フォークの公開に必要な `aoirint/FFmpeg` への書き込み権限
+
 ## 手順
 
-1. `../FFmpeg` で `origin/master` と `upstream/master` をfetchします。
-2. `git merge-base --is-ancestor origin/master upstream/master` で、forkが純粋な
-   fast-forwardとして更新できることを確認します。
-3. upstream `master` を forkの `master` へpushし、remoteのSHAを読み戻します。
-4. upstream URLとfork URLの両方から同じSHAを取得できることを確認します。
-5. ffmpeg-docker の workflow matrix にmaster SHAを追加していないことを
+1. [FFmpeg フォーク](../domain/ffmpeg-sources.md#対象)のローカルクローンを用意します。
+   クローン内で `git remote -v` を実行し、`origin` が `aoirint/FFmpeg`、
+   `upstream` が `FFmpeg/FFmpeg` を指すように設定します。
+2. フォークで `origin/master` と `upstream/master` を fetch します。
+3. `git merge-base --is-ancestor origin/master upstream/master` で、フォークを
+   fast-forward で更新できることを確認します。
+4. upstream の ``master`` をフォークの ``master`` に push し、リモートの SHA を読み戻します。
+5. upstream とフォークの両方から同じ SHA を取得できることを確認します。
+6. ffmpeg-docker の workflow matrix に master の SHA を追加していないことを
    確認します。
 
 ## 失敗時の扱い

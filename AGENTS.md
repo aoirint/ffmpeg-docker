@@ -1,7 +1,7 @@
 # AGENTS.md
 
 FFmpeg の Docker イメージを保守するリポジトリです。
-`ubuntu-aoirint` 版は、隣接する `../FFmpeg` の
+`ubuntu-aoirint` 版は、
 [aoirint/FFmpeg](https://github.com/aoirint/FFmpeg) と連動します。
 エージェント指示、設計文書、リリース運用文書はフォーク側ではなく、このリポジトリで管理します。
 
@@ -11,7 +11,7 @@ FFmpeg の Docker イメージを保守するリポジトリです。
   既存の worktree と元のチェックアウトの未コミット変更は保持します。
 - Dockerfile、ビルド依存関係、GitHub Actions、公開タグを変更するときは、
   通常版・NVIDIA 版・`ubuntu-aoirint` 版への影響を確認します。
-- `ubuntu-aoirint` の参照バージョンを変えるときは、`../FFmpeg` のタグ、コミット、
+- `ubuntu-aoirint` の参照バージョンを変えるときは、フォークのタグ、コミット、
   パッチの適用状態と照合します。
 - Dockerfile、workflow、公開規則、フォーク連携を変更したら、
   [該当する文書](docs/README.md)も同じ変更で更新します。

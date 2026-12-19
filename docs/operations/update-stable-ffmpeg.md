@@ -9,6 +9,7 @@ aoirint 派生版を同じ ffmpeg-docker リリースで公開できる状態に
 
 - Git
 - Docker と Make（イメージのビルド検証用）
+- フォークの公開に必要な `aoirint/FFmpeg` への書き込み権限
 
 ## 手順
 

@@ -9,6 +9,7 @@ Docker workflowの参照versionを変更しません。
 ## 前提
 
 - Git
+- フォークの公開に必要な `aoirint/FFmpeg` への書き込み権限
 
 ## 手順
 
@@ -18,8 +19,7 @@ Docker workflowの参照versionを変更しません。
 2. フォークで `origin/master` と `upstream/master` を fetch します。
 3. `git merge-base --is-ancestor origin/master upstream/master` で、フォークを
    fast-forward で更新できることを確認します。
-4. `aoirint/FFmpeg` への書き込み権限が必要です。upstream の `master` を
-   フォークの `master` に push し、リモートの SHA を読み戻します。
+4. upstream の ``master`` をフォークの ``master`` に push し、リモートの SHA を読み戻します。
 5. upstream とフォークの両方から同じ SHA を取得できることを確認します。
 6. ffmpeg-docker の workflow matrix に master の SHA を追加していないことを
    確認します。

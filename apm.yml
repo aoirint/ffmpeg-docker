@@ -10,7 +10,7 @@ targets:
 dependencies:
   apm:
     - git: aoirint/skills
-      ref: d7e4e238f6aa4f80b1be13194a0e291bc18aef0f
+      ref: 743957fe693da6cba6f96f5c018c03bd0f046a41
       skills:
         - apm-workflow
         - changelog-workflow
@@ -23,9 +23,7 @@ dependencies:
         - prose-quality-check
         - security-check
         - domain-architecture-docs-workflow
-    # Cooldown exception: adopt the shared runbook rules in this documentation change.
-    - git: aoirint/skills/.apm/skills/runbook-workflow
-      ref: c2a15d52f90d422709b5978d7878457f11af8b61
+        - runbook-workflow
   mcp: []
 includes: auto
 scripts: {}

@@ -7,8 +7,8 @@ aoirint 派生版を同じ ffmpeg-docker リリースで公開できる状態に
 
 ## 前提
 
-- `ffmpeg-docker` と `../FFmpeg` の両方を取得していること
-- `../FFmpeg` に `origin` と `upstream` remote が設定されていること
+- [AGENTS.md の作業時のルール](../../AGENTS.md#作業時のルール)に沿ってフォークを取得していること
+- フォークに `origin` と `upstream` remote が設定されていること
 - aoirint/FFmpeg と ffmpeg-docker へ push できること
 - Docker Hub と GHCR の公開資格情報が GitHub Actions に設定されていること
 

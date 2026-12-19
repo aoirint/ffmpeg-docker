@@ -3,3 +3,6 @@ apm_modules/
 
 # Local Git worktrees used by coding agents
 /.agents/worktrees/
+
+# Local FFmpeg fork checkout
+/.agents/references/FFmpeg/

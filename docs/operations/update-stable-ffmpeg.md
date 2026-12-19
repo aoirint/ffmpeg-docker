@@ -8,6 +8,7 @@ aoirint 派生版を同じ ffmpeg-docker リリースで公開できる状態に
 ## 前提
 
 - Git
+- Docker と Make（イメージのビルド検証用）
 
 ## 手順
 

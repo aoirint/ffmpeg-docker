@@ -1,3 +1,3 @@
 # 利用ガイド
 
-- [ランタイム利用者向けガイド](runtime-users/README.md): タグの選び方と、CPU・GPU での使い方。
+- [Docker イメージで FFmpeg を実行する](run-ffmpeg.md): タグの選び方、CPU・GPU での実行例、対応形式の確認方法。

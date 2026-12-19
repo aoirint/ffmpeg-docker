@@ -26,7 +26,6 @@ FFmpeg の Docker イメージを保守するリポジトリです。
 - 依存関係やビルドの変更: [ローカル検証](docs/operations/update-dependencies.md#ローカル検証)。
   変更に応じて検証を実行し、省略した検証と理由は PR に記載します。
 - 公開・リリース: [Docker イメージの公開](docs/operations/publish-images.md)
-- README・利用文書に載せる実行例: [Docker コマンド例の書き方](docs/operations/write-docker-examples.md)
 
 ## Agent Skills
 
@@ -36,6 +35,7 @@ FFmpeg の Docker イメージを保守するリポジトリです。
 - 実装・コンテナ・CI: `code-quality-check`、`docker-quality-check`、`github-actions-quality-check`
 - セキュリティと供給元の確認: `security-check`
 - 文書と変更履歴: `domain-architecture-docs-workflow`、`prose-quality-check`、`changelog-workflow`
+- 作業手順・コマンド例: `runbook-workflow`
 - コミットと GitHub 上の作業: `commit-message-quality-check`、`github-workflow`
 
 APM 管理ファイルを変更するときは、適格な CLI を使い、

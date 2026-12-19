@@ -187,6 +187,33 @@ dependencies:
   - prose-quality-check
   - security-check
   declared_license: MIT
+- repo_url: aoirint/skills
+  name: runbook-workflow
+  host: github.com
+  resolved_commit: c2a15d52f90d422709b5978d7878457f11af8b61
+  resolved_ref: c2a15d52f90d422709b5978d7878457f11af8b61
+  version: unknown
+  virtual_path: .apm/skills/runbook-workflow
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/runbook-workflow
+  - .agents/skills/runbook-workflow/README.ja.md
+  - .agents/skills/runbook-workflow/README.md
+  - .agents/skills/runbook-workflow/SKILL.ja.md
+  - .agents/skills/runbook-workflow/SKILL.md
+  - .agents/skills/runbook-workflow/agents/openai.yaml
+  - .agents/skills/runbook-workflow/references/long-command-examples.ja.md
+  - .agents/skills/runbook-workflow/references/long-command-examples.md
+  deployed_file_hashes:
+    .agents/skills/runbook-workflow/README.ja.md: sha256:67c232a1c4248d399da6c6af59da1f0b41ea93a143f228558a67e1d7d660df96
+    .agents/skills/runbook-workflow/README.md: sha256:2157bfe3f339635b3c33dabbd173b42e93c8047d61ae720e009c4e2b1d07fe72
+    .agents/skills/runbook-workflow/SKILL.ja.md: sha256:786fb0d9595885e988cfa97b019a9e5f8fe14f3f295c9340e7745a00b2403afd
+    .agents/skills/runbook-workflow/SKILL.md: sha256:8c9ab0c36f1c517118a655fcb04a3147d34495b987b24438066991768405afc6
+    .agents/skills/runbook-workflow/agents/openai.yaml: sha256:c55f30e59602ad9281563a89e0fe9341decb8a0b48e62b27019a58394f1699fb
+    .agents/skills/runbook-workflow/references/long-command-examples.ja.md: sha256:39bb2bb8cb943a14644fed1e4886de17c8181568d35bfc58687ddb0e8b83f7a6
+    .agents/skills/runbook-workflow/references/long-command-examples.md: sha256:b63c05cee8574db6026d8d505f1979e8da38aec407d3386eac918eb2ea2b9c66
+  content_hash: sha256:2c104c7e6c20eeb1a09e4547e86ec34521d82501ae5b742bd51b2aa6291456fd
 deployments:
 - kind: project-relative
   target: codex
@@ -899,6 +926,78 @@ deployments:
   - aoirint/skills
   active_owner: aoirint/skills
   content_hash: sha256:40264bc89a19402ef0b8eaf4401dbd8e8213612c47f600b5d9a79cdf5ec5415d
+- kind: project-relative
+  target: codex
+  value: .agents/skills/runbook-workflow
+  runtime: null
+  scope: project
+  owners:
+  - aoirint/skills/.apm/skills/runbook-workflow
+  active_owner: aoirint/skills/.apm/skills/runbook-workflow
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/runbook-workflow/README.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - aoirint/skills/.apm/skills/runbook-workflow
+  active_owner: aoirint/skills/.apm/skills/runbook-workflow
+  content_hash: sha256:67c232a1c4248d399da6c6af59da1f0b41ea93a143f228558a67e1d7d660df96
+- kind: project-relative
+  target: codex
+  value: .agents/skills/runbook-workflow/README.md
+  runtime: null
+  scope: project
+  owners:
+  - aoirint/skills/.apm/skills/runbook-workflow
+  active_owner: aoirint/skills/.apm/skills/runbook-workflow
+  content_hash: sha256:2157bfe3f339635b3c33dabbd173b42e93c8047d61ae720e009c4e2b1d07fe72
+- kind: project-relative
+  target: codex
+  value: .agents/skills/runbook-workflow/SKILL.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - aoirint/skills/.apm/skills/runbook-workflow
+  active_owner: aoirint/skills/.apm/skills/runbook-workflow
+  content_hash: sha256:786fb0d9595885e988cfa97b019a9e5f8fe14f3f295c9340e7745a00b2403afd
+- kind: project-relative
+  target: codex
+  value: .agents/skills/runbook-workflow/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - aoirint/skills/.apm/skills/runbook-workflow
+  active_owner: aoirint/skills/.apm/skills/runbook-workflow
+  content_hash: sha256:8c9ab0c36f1c517118a655fcb04a3147d34495b987b24438066991768405afc6
+- kind: project-relative
+  target: codex
+  value: .agents/skills/runbook-workflow/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - aoirint/skills/.apm/skills/runbook-workflow
+  active_owner: aoirint/skills/.apm/skills/runbook-workflow
+  content_hash: sha256:c55f30e59602ad9281563a89e0fe9341decb8a0b48e62b27019a58394f1699fb
+- kind: project-relative
+  target: codex
+  value: .agents/skills/runbook-workflow/references/long-command-examples.ja.md
+  runtime: null
+  scope: project
+  owners:
+  - aoirint/skills/.apm/skills/runbook-workflow
+  active_owner: aoirint/skills/.apm/skills/runbook-workflow
+  content_hash: sha256:39bb2bb8cb943a14644fed1e4886de17c8181568d35bfc58687ddb0e8b83f7a6
+- kind: project-relative
+  target: codex
+  value: .agents/skills/runbook-workflow/references/long-command-examples.md
+  runtime: null
+  scope: project
+  owners:
+  - aoirint/skills/.apm/skills/runbook-workflow
+  active_owner: aoirint/skills/.apm/skills/runbook-workflow
+  content_hash: sha256:b63c05cee8574db6026d8d505f1979e8da38aec407d3386eac918eb2ea2b9c66
 - kind: project-relative
   target: codex
   value: .agents/skills/security-check

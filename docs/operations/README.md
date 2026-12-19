@@ -11,7 +11,6 @@
   fork のfast-forwardを説明します。
 - [Docker イメージの公開](publish-images.md): `main` への push を契機とする
   Docker Hub・GHCR への公開と、GitHub Release の作成条件を説明します。
-- [Docker コマンド例の書き方](write-docker-examples.md): README や利用文書の実行例の表記を説明します。
 
 workflow、レジストリ、認証、リリース規則、更新対象ファイルが変わったときに
 この区分を更新します。

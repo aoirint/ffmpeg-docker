@@ -124,3 +124,11 @@ retains the supplied copyright attribution for the deployed Skill copies.
 - Cooldown: the maintainer requested immediate adoption of this exact direct
   `aoirint/skills` commit. This exception waives only its waiting period;
   dependencies remain subject to independent review and cooldown.
+
+### aoirint/skills: runbook-workflow
+
+- Source: <https://github.com/aoirint/skills>
+- Virtual path: `.apm/skills/runbook-workflow`
+- Commit: `c2a15d52f90d422709b5978d7878457f11af8b61`
+- License: MIT, <https://github.com/aoirint/skills/blob/c2a15d52f90d422709b5978d7878457f11af8b61/LICENSE>
+- Copyright: Copyright (c) 2026 aoirint
